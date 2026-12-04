@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Arco protector superior familiar -->
+    <path
+        android:strokeColor="#F59E0B"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M27,62 C27,34 81,34 81,62" />
+
+    <!-- Figura 1: Apoderado / Tutor (Cabeza) -->
+    <path
+        android:fillColor="#D97706"
+        android:pathData="M44,46 m-7.5,0 a7.5,7.5 0 1,0 15,0 a7.5,7.5 0 1,0 -7.5,0" />
+
+    <!-- Figura 2: Estudiante acompañado (Cabeza) -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M63,50 m-6,0 a6,6 0 1,0 12,0 a6,6 0 1,0 -6,0" />
+
+    <!-- Lazo inferior de unión y protección familiar -->
+    <path
+        android:strokeColor="#D97706"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M34,68 C42,57 52,65 57,65 C62,65 68,59 74,68" />
+
+    <!-- Base de contención inferior -->
+    <path
+        android:strokeColor="#FBBF24"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M38,77 C48,83 60,83 70,77" />
+</vector>
